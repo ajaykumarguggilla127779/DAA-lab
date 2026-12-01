@@ -46,3 +46,12 @@ The program implements Kruskal’s Algorithm to find the Minimum Spanning Tree (
 Conclusion
 
 Thus, Kruskal’s Algorithm is successfully implemented to find the Minimum Spanning Tree of a weighted graph. It selects the minimum-weight edges without forming cycles and calculates the total weight of the MST.
+PRACTICE 11: Summary
+The Floyd-Warshall Algorithm is used to find the shortest paths between all pairs of vertices in a weighted graph. In this program, a graph containing 4 vertices is considered. The algorithm checks all possible intermediate vertices and updates the distance matrix whenever a shorter path is found. Finally, it displays the shortest distance between every pair of vertices.
+Conclusion
+Thus, the Floyd-Warshall Algorithm was successfully implemented using Python. The program calculates the shortest distances between all pairs of vertices in a graph. It is useful in network routing, navigation systems, and finding optimal paths in graphs.
+
+practice 12 Summary
+The Travelling Salesman Problem (TSP) is used to find the shortest possible route that visits every city exactly once and returns to the starting city. In this Python program, a graph containing 4 cities is considered. The program uses permutations to check all possible routes, calculates their total costs, and identifies the route with the minimum cost.
+Conclusion
+Thus, the Travelling Salesman Problem was successfully implemented using Python. The program finds the minimum travel cost and the best possible path. It is useful in route optimization, transportation, delivery services, and network planning.
